@@ -1,0 +1,15 @@
+{
+  "name": "empresa",
+  "version": "1.0.0",
+  "main": "RI4.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "ri4": "github:EnzoGabrielCode/modulo-RI4"
+  }
+}
